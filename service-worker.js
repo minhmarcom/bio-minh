@@ -1,4 +1,4 @@
-const CACHE_NAME = 'minh-marcom-v39-showcase-ready';
+const CACHE_NAME = 'minh-marcom-v40-parallel-services';
 const APP_SHELL = [
     './',
     './index.html',

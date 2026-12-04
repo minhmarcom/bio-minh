@@ -153,7 +153,7 @@
 
     <link rel="stylesheet" href="/style.css?v=2019">
     <link rel="stylesheet" href="/modern.css?v=2019">
-    <link rel="stylesheet" href="/app-redesign.css?v=2019">
+    <link rel="stylesheet" href="/app-redesign.css?v=2020">
     <!-- Google Font: Be Vietnam Pro -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -728,6 +728,7 @@
                     <!-- Category Filter Tabs -->
                     <div class="project-filter-tabs" role="tablist" aria-label="Lọc theo phân loại">
                         <button class="filter-tab is-active" type="button" data-filter="all">Tất cả (08)</button>
+                        <button class="filter-tab" type="button" data-filter="parallel">Vận hành song song (02)</button>
                         <button class="filter-tab" type="button" data-filter="app">Ứng dụng số (04)</button>
                         <button class="filter-tab" type="button" data-filter="web">Website & Brand (02)</button>
                         <button class="filter-tab" type="button" data-filter="b2b">Thương mại & B2B (02)</button>
@@ -737,7 +738,89 @@
                 <!-- Project List (Single-column, generous width) -->
                 <div class="project-list" id="project-list-container">
                     
-                    <!-- 01. NABADEN (Featured) -->
+                    <!-- 01. MINH.ASIA (Parallel Service - Featured) -->
+                    <article class="project-card" data-category="app parallel" data-featured="true">
+                        <div class="project-media-wrapper">
+                            <div class="project-media">
+                                <img src="/assets/projects/minh-asia.jpg" alt="Nền tảng voucher du lịch và vui chơi MINH.ASIA" loading="lazy">
+                            </div>
+                            <div class="media-overlay-tags">
+                                <span class="media-category-pill">
+                                    <i data-lucide="compass"></i>
+                                    Du lịch &amp; Giải trí
+                                </span>
+                                <span class="media-status-pill">
+                                    <span class="live-indicator"></span>
+                                    Vận hành song song
+                                </span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-body-top">
+                                <span class="project-domain-chip">
+                                    <i data-lucide="globe"></i>
+                                    minh.asia
+                                </span>
+                                <span class="project-order-tag">#01 · Vận hành song song</span>
+                            </div>
+                            <h2 class="project-title">MINH.ASIA</h2>
+                            <p class="project-description">
+                                Nền tảng thương mại dịch vụ booking vé cáp treo, khu vui chơi Sun World, VinWonders, show diễn và tour trải nghiệm toàn quốc.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Voucher du lịch</span>
+                                <span class="tech-tag">Vé vui chơi toàn quốc</span>
+                                <span class="tech-tag">Thanh toán QR</span>
+                            </div>
+                            <a href="https://minh.asia" target="_blank" rel="noopener noreferrer" class="project-cta-link">
+                                <span>Trải nghiệm đặt vé</span>
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 02. KHÁM PHÁ TÂY NINH (Parallel Service - Featured) -->
+                    <article class="project-card" data-category="app parallel" data-featured="true">
+                        <div class="project-media-wrapper">
+                            <div class="project-media">
+                                <img src="/assets/projects/tayninh-app.png" alt="Giao diện nền tảng Khám Phá Tây Ninh" loading="lazy">
+                            </div>
+                            <div class="media-overlay-tags">
+                                <span class="media-category-pill">
+                                    <i data-lucide="compass"></i>
+                                    Nền tảng Du lịch số
+                                </span>
+                                <span class="media-status-pill">
+                                    <span class="live-indicator"></span>
+                                    Vận hành song song
+                                </span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-body-top">
+                                <span class="project-domain-chip">
+                                    <i data-lucide="globe"></i>
+                                    tayninh.lnm.vn
+                                </span>
+                                <span class="project-order-tag">#02 · Vận hành song song</span>
+                            </div>
+                            <h2 class="project-title">Khám Phá Tây Ninh</h2>
+                            <p class="project-description">
+                                Nền tảng cẩm nang du lịch số, khám phá điểm đến đặc sắc, đặt tour trải nghiệm, vé cáp treo và tiện ích du lịch toàn diện tại Tây Ninh.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Du lịch số Tây Ninh</span>
+                                <span class="tech-tag">Cẩm nang &amp; Đặt tour</span>
+                                <span class="tech-tag">Mobile First</span>
+                            </div>
+                            <a href="https://tayninh.lnm.vn" target="_blank" rel="noopener noreferrer" class="project-cta-link">
+                                <span>Khám phá Tây Ninh</span>
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 03. NABADEN (Featured) -->
                     <article class="project-card" data-category="app" data-featured="true">
                         <div class="project-media-wrapper">
                             <div class="project-media">
@@ -746,7 +829,7 @@
                             <div class="media-overlay-tags">
                                 <span class="media-category-pill">
                                     <i data-lucide="sparkles"></i>
-                                    Nông sản & OCOP
+                                    Nông sản &amp; OCOP
                                 </span>
                                 <span class="media-status-pill">
                                     <span class="live-indicator"></span>
@@ -760,7 +843,7 @@
                                     <i data-lucide="globe"></i>
                                     app.nabaden.vn
                                 </span>
-                                <span class="project-order-tag">#01 · Tiêu biểu</span>
+                                <span class="project-order-tag">#03 · Tiêu biểu</span>
                             </div>
                             <h2 class="project-title">NABADEN</h2>
                             <p class="project-description">
@@ -778,7 +861,7 @@
                         </div>
                     </article>
 
-                    <!-- 02. MÃNG CẦU BÀ ĐEN -->
+                    <!-- 04. MÃNG CẦU BÀ ĐEN -->
                     <article class="project-card" data-category="web">
                         <div class="project-media-wrapper">
                             <div class="project-media">
@@ -787,7 +870,7 @@
                             <div class="media-overlay-tags">
                                 <span class="media-category-pill">
                                     <i data-lucide="tag"></i>
-                                    Thương hiệu & Bán lẻ
+                                    Thương hiệu &amp; Bán lẻ
                                 </span>
                                 <span class="media-status-pill">
                                     <span class="live-indicator"></span>
@@ -801,7 +884,7 @@
                                     <i data-lucide="globe"></i>
                                     mangcaubaden.vn
                                 </span>
-                                <span class="project-order-tag">#02</span>
+                                <span class="project-order-tag">#04</span>
                             </div>
                             <h2 class="project-title">Mãng Cầu Bà Đen</h2>
                             <p class="project-description">
@@ -819,48 +902,7 @@
                         </div>
                     </article>
 
-                    <!-- 03. KHÁM PHÁ TÂY NINH -->
-                    <article class="project-card" data-category="app">
-                        <div class="project-media-wrapper">
-                            <div class="project-media">
-                                <img src="/assets/projects/tayninh-app.png" alt="Giao diện nền tảng Khám Phá Tây Ninh" loading="lazy">
-                            </div>
-                            <div class="media-overlay-tags">
-                                <span class="media-category-pill">
-                                    <i data-lucide="compass"></i>
-                                    Nền tảng Du lịch số
-                                </span>
-                                <span class="media-status-pill">
-                                    <span class="live-indicator"></span>
-                                    Live Web App
-                                </span>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-body-top">
-                                <span class="project-domain-chip">
-                                    <i data-lucide="globe"></i>
-                                    tayninh.lnm.vn
-                                </span>
-                                <span class="project-order-tag">#03</span>
-                            </div>
-                            <h2 class="project-title">Khám Phá Tây Ninh</h2>
-                            <p class="project-description">
-                                Nền tảng cẩm nang du lịch số, khám phá điểm đến đặc sắc, đặt tour trải nghiệm, vé cáp treo và tiện ích du lịch toàn diện tại Tây Ninh.
-                            </p>
-                            <div class="project-tech-tags">
-                                <span class="tech-tag">Du lịch số Tây Ninh</span>
-                                <span class="tech-tag">Cẩm nang & Đặt tour</span>
-                                <span class="tech-tag">Mobile First</span>
-                            </div>
-                            <a href="https://tayninh.lnm.vn" target="_blank" rel="noopener noreferrer" class="project-cta-link">
-                                <span>Khám phá Tây Ninh</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 04. NÚI BÀ ĐEN -->
+                    <!-- 05. NÚI BÀ ĐEN -->
                     <article class="project-card" data-category="app">
                         <div class="project-media-wrapper">
                             <div class="project-media">
@@ -869,7 +911,7 @@
                             <div class="media-overlay-tags">
                                 <span class="media-category-pill">
                                     <i data-lucide="map-pin"></i>
-                                    Du lịch & Đặt vé
+                                    Du lịch &amp; Đặt vé
                                 </span>
                                 <span class="media-status-pill">
                                     <span class="live-indicator"></span>
@@ -883,7 +925,7 @@
                                     <i data-lucide="globe"></i>
                                     nuibaden.lnm.vn
                                 </span>
-                                <span class="project-order-tag">#04</span>
+                                <span class="project-order-tag">#05</span>
                             </div>
                             <h2 class="project-title">Núi Bà Đen</h2>
                             <p class="project-description">
@@ -901,7 +943,7 @@
                         </div>
                     </article>
 
-                    <!-- 05. NATUS CLEAN -->
+                    <!-- 06. NATUS CLEAN -->
                     <article class="project-card" data-category="web">
                         <div class="project-media-wrapper">
                             <div class="project-media">
@@ -924,7 +966,7 @@
                                     <i data-lucide="globe"></i>
                                     natus.lnm.vn
                                 </span>
-                                <span class="project-order-tag">#05</span>
+                                <span class="project-order-tag">#06</span>
                             </div>
                             <h2 class="project-title">NATUS CLEAN</h2>
                             <p class="project-description">
@@ -942,7 +984,7 @@
                         </div>
                     </article>
 
-                    <!-- 06. VICATRA -->
+                    <!-- 07. VICATRA -->
                     <article class="project-card" data-category="b2b">
                         <div class="project-media-wrapper">
                             <div class="project-media">
@@ -965,7 +1007,7 @@
                                     <i data-lucide="globe"></i>
                                     vicatra.com
                                 </span>
-                                <span class="project-order-tag">#06</span>
+                                <span class="project-order-tag">#07</span>
                             </div>
                             <h2 class="project-title">VICATRA</h2>
                             <p class="project-description">
@@ -983,7 +1025,7 @@
                         </div>
                     </article>
 
-                    <!-- 07. THẾ GIỚI CHAY x VICATRA -->
+                    <!-- 08. THẾ GIỚI CHAY x VICATRA -->
                     <article class="project-card" data-category="b2b">
                         <div class="project-media-wrapper" style="background: #231F18;">
                             <div class="project-media">
@@ -1006,7 +1048,7 @@
                                     <i data-lucide="globe"></i>
                                     vicatra.com/the-gioi-chay
                                 </span>
-                                <span class="project-order-tag">#07</span>
+                                <span class="project-order-tag">#08</span>
                             </div>
                             <h2 class="project-title">Thế Giới Chay x VICATRA</h2>
                             <p class="project-description">
@@ -1019,47 +1061,6 @@
                             </div>
                             <a href="https://vicatra.com/the-gioi-chay" target="_blank" rel="noopener noreferrer" class="project-cta-link">
                                 <span>Xem catalog trực tuyến</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 08. MINH.ASIA -->
-                    <article class="project-card" data-category="app">
-                        <div class="project-media-wrapper">
-                            <div class="project-media">
-                                <img src="/assets/projects/minh-asia.jpg" alt="Nền tảng voucher du lịch và vui chơi MINH.ASIA" loading="lazy">
-                            </div>
-                            <div class="media-overlay-tags">
-                                <span class="media-category-pill">
-                                    <i data-lucide="compass"></i>
-                                    Du lịch & Giải trí
-                                </span>
-                                <span class="media-status-pill">
-                                    <span class="live-indicator"></span>
-                                    Live Booking
-                                </span>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-body-top">
-                                <span class="project-domain-chip">
-                                    <i data-lucide="globe"></i>
-                                    minh.asia
-                                </span>
-                                <span class="project-order-tag">#08</span>
-                            </div>
-                            <h2 class="project-title">MINH.ASIA</h2>
-                            <p class="project-description">
-                                Nền tảng thương mại dịch vụ booking vé cáp treo, khu vui chơi Sun World, VinWonders, show diễn và tour trải nghiệm toàn quốc.
-                            </p>
-                            <div class="project-tech-tags">
-                                <span class="tech-tag">Voucher du lịch</span>
-                                <span class="tech-tag">Vé vui chơi toàn quốc</span>
-                                <span class="tech-tag">Thanh toán QR</span>
-                            </div>
-                            <a href="https://minh.asia" target="_blank" rel="noopener noreferrer" class="project-cta-link">
-                                <span>Trải nghiệm đặt vé</span>
                                 <i data-lucide="arrow-up-right"></i>
                             </a>
                         </div>
@@ -1152,7 +1153,8 @@
                 const filter = tab.dataset.filter;
 
                 projectCards.forEach((card) => {
-                    const matches = filter === 'all' || card.dataset.category === filter;
+                    const categories = (card.dataset.category || '').split(/\s+/);
+                    const matches = filter === 'all' || categories.includes(filter);
                     if (matches) {
                         card.style.display = '';
                     } else {
