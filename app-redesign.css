@@ -225,17 +225,6 @@ body {
   white-space: nowrap;
 }
 
-.topbar-badge-link {
-  text-decoration: none;
-  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
-}
-
-.topbar-badge-link:hover {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #FFFFFF;
-}
-
 /* ================================================================
    Editorial Hero Spotlight (/)
    ================================================================ */
@@ -1324,46 +1313,7 @@ body {
   font-size: 13px;
   color: var(--muted);
   line-height: 1.55;
-  margin: 0 0 16px;
-}
-
-.project-filter-tabs {
-  display: flex;
-  gap: 7px;
-  overflow-x: auto;
-  padding: 2px 2px 6px;
-  margin: 0 -2px 14px;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-}
-
-.project-filter-tabs::-webkit-scrollbar {
-  display: none;
-}
-
-.filter-tab {
-  flex-shrink: 0;
-  padding: 7px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--line-strong);
-  background: var(--card);
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.18s ease;
-}
-
-.filter-tab:hover {
-  border-color: var(--accent);
-  color: var(--ink);
-}
-
-.filter-tab.is-active {
-  background: var(--ink);
-  color: #FFFFFF;
-  border-color: var(--ink);
-  box-shadow: 0 4px 12px rgba(23, 24, 22, 0.16);
+  margin: 0;
 }
 
 .project-list {

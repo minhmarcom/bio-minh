@@ -185,15 +185,6 @@
                     <p class="projects-hero-desc">
                         Các nền tảng Web App, Thương mại số và Cổng thông tin do Lâm Nhật Minh trực tiếp thiết kế, phát triển và đưa vào vận hành thực tế.
                     </p>
-
-                    <!-- Category Filter Tabs -->
-                    <div class="project-filter-tabs" role="tablist" aria-label="Lọc theo phân loại">
-                        <button class="filter-tab is-active" type="button" data-filter="all">Tất cả (08)</button>
-                        <button class="filter-tab" type="button" data-filter="parallel">Vận hành song song (02)</button>
-                        <button class="filter-tab" type="button" data-filter="app">Ứng dụng số (04)</button>
-                        <button class="filter-tab" type="button" data-filter="web">Website & Brand (02)</button>
-                        <button class="filter-tab" type="button" data-filter="b2b">Thương mại & B2B (02)</button>
-                    </div>
                 </div>
 
                 <!-- Project List (Single-column, generous width) -->
@@ -601,28 +592,6 @@
     <script src="/script.js?v=1853"></script>
     <script>
         lucide.createIcons();
-
-        // Interactive Category Filter
-        const filterTabs = document.querySelectorAll('.filter-tab');
-        const projectCards = document.querySelectorAll('.project-card');
-
-        filterTabs.forEach((tab) => {
-            tab.addEventListener('click', () => {
-                filterTabs.forEach((t) => t.classList.remove('is-active'));
-                tab.classList.add('is-active');
-                const filter = tab.dataset.filter;
-
-                projectCards.forEach((card) => {
-                    const categories = (card.dataset.category || '').split(/\s+/);
-                    const matches = filter === 'all' || categories.includes(filter);
-                    if (matches) {
-                        card.style.display = '';
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-            });
-        });
     </script>
 </body>
 </html>

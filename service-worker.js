@@ -1,4 +1,4 @@
-const CACHE_NAME = 'minh-marcom-v43-zalo-consult';
+const CACHE_NAME = 'minh-marcom-v44-clean-headers';
 const APP_SHELL = [
     './',
     './index.html',
